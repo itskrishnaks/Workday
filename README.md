@@ -10,7 +10,6 @@ A starting point for my Workday work: Workday Financials, Workday integrations a
 ## My other Workday repos
 | Repo | What it covers |
 |---|---|
-| [financeaidata](https://github.com/krishnafitech/financeaidata) | 40 Python ML labs, including Workday Financials journal anomalies, duplicate invoices, late payments, spend category suggestions and Workday to Adaptive reconciliation |
 | [finance-ai-agents](https://github.com/krishnafitech/finance-ai-agents) | AI agents for variance commentary, journal review and workforce plan checks |
 | [workday-integration-patterns](https://github.com/krishnafitech/workday-integration-patterns) | EIB, RaaS, Core Connectors and Studio patterns, with a RaaS Python client |
 | [adaptive-planning-toolkit](https://github.com/krishnafitech/adaptive-planning-toolkit) | Adaptive Planning checklists, templates, backtracing method and validation scripts |
@@ -22,4 +21,4 @@ A starting point for my Workday work: Workday Financials, Workday integrations a
 
 ## License
 
-MIT. Copyright (c) 2026 Krishna Singh. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
+MIT. Copyright (c) 2026 krishnafitech. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
