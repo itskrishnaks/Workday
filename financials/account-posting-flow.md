@@ -15,7 +15,7 @@ flowchart LR
 - **Spend categories and revenue categories** describe what was bought or sold. Posting rules translate them to ledger accounts. This keeps users away from the chart of accounts.
 - **Worktags flow from the transaction line to the journal line**, which is why the worktag set on a transaction matters for reporting.
 - **One posting rule change affects every future transaction** of that type. Test rule changes in a non-production tenant first.
-- **Manual journals** are still needed for accruals, reclasses and adjustments. They are also the main target of journal review. See the journal review agent in [finance-ai-agents](https://github.com/krishnafitech/finance-ai-agents).
+- **Manual journals** are still needed for accruals, reclasses and adjustments. They are also the main target of journal review. See the journal review agent in finance-ai-agents.
 
 ## How this affects planning
 The planning tool loads ledger balances, not transactions. If a spend category maps to the wrong ledger account, the planning actuals are wrong even though the transaction looks right. When an actuals break appears in planning, check the posting rule before the integration.
